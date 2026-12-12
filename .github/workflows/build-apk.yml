@@ -85,6 +85,7 @@ jobs:
               "    }\n"
               "}\n"
               "dependencies {\n"
+              "    implementation platform(\x27org.jetbrains.kotlin:kotlin-bom:1.8.22\x27)\n"
               "    implementation \x27androidx.appcompat:appcompat:1.7.0\x27\n"
               "}\n",
               encoding="utf-8",
